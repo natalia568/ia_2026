@@ -3,10 +3,6 @@ import copy
 
 class Estat:
 
-    accions = [ ("D", 0), ("D", 1), ("D", 2), ("D", 3), ("D", 4),
-                ("G", 0), ("G", 1), ("G", 2), ("G", 3), ("G", 4),
-                ("B", 0), ("B", 1), ("B", 2), ("B", 3), ("B", 4)]
-
     def __init__(self, monedes: str, cost: int = 0, cami=None):
         if cami is None:
             cami = []
@@ -23,8 +19,10 @@ class Estat:
     def __gira(moneda):
         if moneda   == "C":
             return "X"
-        else:
+        elif moneda == "X":
             return "C"
+        else: 
+            return " "
 
 
    
