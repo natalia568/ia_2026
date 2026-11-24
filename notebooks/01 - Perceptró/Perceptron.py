@@ -50,7 +50,10 @@ class Perceptron:
             Second apply the step function
             Return a list with classes
         """
+        
+       
+        score=np.dot(X, self.w_[1:]) + self.w_[0]
+        predition = np.where(score>=0, 1,-1)
+           
 
-        # TODO: Put your code
-
-        return np.random.randint(0, 2, size=X.shape[0])  # remove
+        return predition

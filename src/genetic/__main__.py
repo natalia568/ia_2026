@@ -1,6 +1,5 @@
 from genetic import agent, joc
 
-
 def main():
     genetic = joc.Genetic(
         [agent.Genetic()]
